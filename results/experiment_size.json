@@ -1,0 +1,11 @@
+{
+ "day_to_day_sd_within_zone": 0.164,
+ "mean_log_effect": -0.112,
+ "zone_days_per_arm_for_true_effect": 34,
+ "zone_days_per_arm_for_5pct": 170,
+ "design 24 zones x 14 days": {
+  "mean": -0.1054,
+  "spread": 0.0334,
+  "detected": 0.9115
+ }
+}

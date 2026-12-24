@@ -1,0 +1,19 @@
+                  cost  active   wait  wait5   shelf     age     ctd   late  latemin   hold  missed
+policy                                                                                             
+send now         9.464  12.193  0.889  0.064   9.490  25.846  30.818  0.321    3.364  0.348   136.0
+platform rule    9.508  12.161  0.808  0.059   9.692  25.962  30.934  0.321    3.436  0.518   148.0
+prediction rule  9.453  12.065  0.624  0.046  10.087  26.052  31.024  0.320    3.358  1.098   153.0
+cost rule        9.494  11.909  0.652  0.048  10.045  26.336  31.308  0.329    3.446  1.206   152.0
+learned          9.106  11.567  0.792  0.058   9.078  25.919  30.891  0.330    2.997  2.025   139.0
+perfect timing   8.765  11.666  0.149  0.003   8.966  24.521  29.494  0.281    2.678  1.224   136.0
+policy  send now  platform rule  prediction rule  cost rule  learned  perfect timing
+supply                                                                              
+0.70       11.07          11.20            11.10      11.11    10.09           10.15
+0.85        8.95           8.95             8.91       8.97     8.85            8.35
+1.00        8.37           8.38             8.34       8.40     8.37            7.80
+by network {0: 9.102}
+learned vs send now: ['-3.8%', '-5.8%', '-2.1%'] | new zones only ['-3.5%', '-5.0%', '-1.5%']
+learned vs platform rule: ['-4.2%', '-6.5%', '-2.4%'] | new zones only ['-3.9%', '-5.8%', '-1.2%']
+learned vs prediction rule: ['-3.7%', '-5.6%', '-2.0%'] | new zones only ['-3.7%', '-5.9%', '-1.1%']
+learned vs cost rule: ['-4.1%', '-6.0%', '-2.4%'] | new zones only ['-4.1%', '-6.3%', '-1.7%']
+learned vs perfect timing: ['+3.9%', '+2.6%', '+5.2%'] | new zones only ['+3.1%', '+1.6%', '+5.4%']

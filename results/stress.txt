@@ -1,0 +1,9 @@
+policy                             cost rule  learned  platform rule  prediction rule  learned vs platform  learned vs cost rule
+case                                                                                                                            
+as planned                             8.737    8.775          8.952            8.851               -0.020                 0.004
+kitchens 25% slower than expected      9.941    9.973         10.244           10.177               -0.026                 0.003
+travel times much less certain         8.890    8.927          9.124            9.033               -0.022                 0.004
+couriers decline twice as often        8.732    8.685          8.948            8.842               -0.029                -0.005
+15% fewer couriers than planned       10.188    9.810         10.956           10.838               -0.105                -0.037
+prediction error cut by 25%            8.321    8.422          8.506            8.388               -0.010                 0.012
+prediction error cut by half           7.971    8.034          8.174            8.054               -0.017                 0.008

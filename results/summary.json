@@ -1,0 +1,78 @@
+{
+ "slow 1.0 vs platform rule": [
+  -12.3,
+  -18.5,
+  -5.3
+ ],
+ "slow 1.0 vs cost rule": [
+  -5.1,
+  -8.6,
+  -1.7
+ ],
+ "slow 1.2 vs platform rule": [
+  -2.7,
+  -4.8,
+  -0.9
+ ],
+ "slow 1.2 vs cost rule": [
+  -0.3,
+  -0.8,
+  0.3
+ ],
+ "slow 1.4 vs platform rule": [
+  0.5,
+  -0.2,
+  1.5
+ ],
+ "slow 1.4 vs cost rule": [
+  1.2,
+  0.3,
+  2.1
+ ],
+ "data 0.7 vs platform rule": [
+  -9.9,
+  -15.4,
+  -4.8
+ ],
+ "data 0.7 vs cost rule": [
+  -9.2,
+  -14.0,
+  -4.6
+ ],
+ "data 1.0 vs platform rule": [
+  -0.0,
+  -1.0,
+  1.0
+ ],
+ "data 1.0 vs cost rule": [
+  -0.3,
+  -1.2,
+  0.5
+ ],
+ "learned vs send now wait": [
+  -26.1,
+  -29.2,
+  -22.6
+ ],
+ "late minutes vs platform": [
+  -25.5,
+  -38.2,
+  -8.1
+ ],
+ "active vs platform": [
+  -6.2,
+  -7.6,
+  -4.9
+ ],
+ "perfect vs prediction": [
+  -14.6,
+  -16.9,
+  -12.3
+ ],
+ "orders tested": 50991,
+ "each network vs cost rule, short": [
+  -4.6,
+  -4.8,
+  -5.8
+ ]
+}

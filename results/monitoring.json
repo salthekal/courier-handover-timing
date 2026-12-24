@@ -1,0 +1,29 @@
+{
+ "20221022": {
+  "orders": 67629,
+  "calibration_gap": 0.0095,
+  "psi_max": 0.013,
+  "alerts": []
+ },
+ "20221023": {
+  "orders": 67734,
+  "calibration_gap": 0.0127,
+  "psi_max": 0.02,
+  "alerts": []
+ },
+ "20221024": {
+  "orders": 58608,
+  "calibration_gap": 0.0038,
+  "psi_max": 0.005,
+  "alerts": []
+ },
+ "test alarm: kitchens 6 minutes slower than usual (made-up fault)": {
+  "orders": 58608,
+  "calibration_gap": 0.1563,
+  "psi_max": 2.439,
+  "alerts": [
+   "input changed: est_prep",
+   "predictions off by more than 3 points"
+  ]
+ }
+}
